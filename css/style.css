@@ -1,0 +1,97 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-decoration: none;
+	text-align: center;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	list-style: none;
+	transition: all 0.3s ease;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	background: #F9F9F9;
+}
+
+#main {
+}
+
+#main .wrappper {
+	margin: 100px 200px;
+}
+
+#main .wrappper h6 {
+	color: #A4A4A4;
+	font-size: 20px;
+}
+
+#main .wrappper h1 {
+	color: #8b1e00;
+	font-size: 70px;
+	margin-top: 50px;
+}
+
+#main .wrappper .time {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+}
+
+#main .wrappper .time .age {
+	width: 30%;
+}
+
+#main .wrappper .time .age h1 {
+	color: #8b1e00;
+	font-size: 50px;
+}
+
+#main .wrappper .time .age h6 {
+	color: #A4A4A4;
+}
+
+#main footer {
+	height: 150px;
+	padding: 0 100px;
+	background: #F1F1F1F1;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+#main footer .left {
+	text-align-last: left;
+}
+
+#main footer .left h3 {
+	color: #8b1e00;
+	margin-bottom: 20px;
+}
+
+#main footer .left p {
+	color: #A4A4A4;
+}
+
+#main footer .right {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+#main footer .right a {
+}
+
+#main footer .right a .label {
+	color: #A4A4A4;
+	margin-right: 20px;
+}
+
+#main footer .right a .label:last-child {
+	margin-right: 0;
+}
